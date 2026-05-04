@@ -1,0 +1,10 @@
+{
+    "name": "codespace-for-skill",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "Github.copilot"
+            ]
+        }
+    }
+}
